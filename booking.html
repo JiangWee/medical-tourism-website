@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Consultation - ChinaCare Medical Tourism</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>ChinaCare</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#why-china">Why China</a></li>
+                <li><a href="index.html#process">Process</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <a href="booking.html" class="btn-book">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-header">
+                <h1>Book Your Free Consultation</h1>
+                <p>Fill out the form below and our team will contact you within 24 hours</p>
+            </div>
+
+            <div class="booking-wrapper">
+                <form id="bookingForm" class="booking-form">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h2><i class="fas fa-user"></i> Personal Information</h2>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <input type="text" id="country" name="country" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="dateOfBirth">Date of Birth</label>
+                                <input type="date" id="dateOfBirth" name="dateOfBirth">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Medical Information -->
+                    <div class="form-section">
+                        <h2><i class="fas fa-heartbeat"></i> Medical Information</h2>
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="serviceType">Interested Service *</label>
+                                <select id="serviceType" name="serviceType" required>
+                                    <option value="">Select a service</option>
+                                    <option value="health-checkup">Comprehensive Health Checkup</option>
+                                    <option value="dental">Dental Treatment</option>
+                                    <option value="tcm">Traditional Chinese Medicine</option>
+                                    <option value="cardiology">Cardiology</option>
+                                    <option value="orthopedics">Orthopedics</option>
+                                    <option value="ophthalmology">Ophthalmology</option>
+                                    <option value="gynecology">Gynecology</option>
+                                    <option value="other">Other / Not Sure</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Do you have any existing medical conditions?</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="conditions" value="diabetes">
+                                        <span>Diabetes</span>
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="conditions" value="hypertension">
+                                        <span>Hypertension</span>
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="conditions" value="heart-disease">
+                                        <span>Heart Disease</span>
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="conditions" value="allergies">
+                                        <span>Allergies</span>
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="conditions" value="none">
+                                        <span>None</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="medicalHistory">Describe your medical concerns or what you'd like to address</label>
+                                <textarea id="medicalHistory" name="medicalHistory" rows="4" placeholder="Please describe your symptoms, concerns, or what treatment you're looking for..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Travel Preferences -->
+                    <div class="form-section">
+                        <h2><i class="fas fa-plane"></i> Travel Preferences</h2>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Arrival Date</label>
+                                <input type="date" id="preferredDate" name="preferredDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="duration">Expected Duration (days)</label>
+                                <input type="number" id="duration" name="duration" min="1" placeholder="e.g., 7">
+                            </div>
+                            <div class="form-group">
+                                <label for="groupSize">Number of People</label>
+                                <input type="number" id="groupSize" name="groupSize" min="1" value="1">
+                            </div>
+                            <div class="form-group">
+                                <label for="accommodation">Accommodation Preference</label>
+                                <select id="accommodation" name="accommodation">
+                                    <option value="">Select preference</option>
+                                    <option value="hotel">Hotel (I need help booking)</option>
+                                    <option value="apartment">Apartment / Rental</option>
+                                    <option value="hospital">Hospital Housing</option>
+                                    <option value="own">I'll arrange my own</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="specialRequests">Special Requests or Questions</label>
+                                <textarea id="specialRequests" name="specialRequests" rows="3" placeholder="Any special requirements, dietary needs, or questions..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Consent -->
+                    <div class="form-section consent-section">
+                        <label class="consent-label">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <span>I agree to the collection and processing of my personal information for the purpose of medical consultation and travel arrangement. *</span>
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        <span class="btn-text">Submit Inquiry</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+
+                    <!-- Success Message -->
+                    <div class="success-message" id="successMessage" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Thank You!</h3>
+                        <p>Your inquiry has been submitted successfully. Our team will contact you within 24 hours.</p>
+                        <a href="index.html" class="btn-back">Back to Home</a>
+                    </div>
+
+                    <!-- Error Message -->
+                    <div class="error-message" id="errorMessage" style="display: none;">
+                        <div class="error-icon">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                        <h3>Oops!</h3>
+                        <p>Something went wrong. Please try again or contact us directly.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>ChinaCare</span>
+                </div>
+                <p>Your trusted partner for quality medical care in China.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ChinaCare Medical Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>
