@@ -1,0 +1,28 @@
+{
+  "name": "medical-tourism-website",
+  "version": "1.0.0",
+  "description": "ChinaCare Medical Tourism Website - Quality Healthcare in China",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JiangWee/medical-tourism-website.git"
+  },
+  "keywords": [
+    "medical-tourism",
+    "healthcare",
+    "china",
+    "medical-services"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JiangWee/medical-tourism-website/issues"
+  },
+  "homepage": "https://github.com/JiangWee/medical-tourism-website#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
