@@ -8,8 +8,8 @@ document.addEventListener('DOMContentLoaded', function() {
     const successMessage = document.getElementById('successMessage');
     const errorMessage = document.getElementById('errorMessage');
 
-    // API配置 - 修改为您的后端API地址
-    const API_URL = '/api/medical-inquiry';
+    // API配置 - 使用Railway后端API
+    const API_URL = 'https://gift-shop-backend-production.up.railway.app/api/medical-inquiry';
 
     // 表单提交处理
     if (bookingForm) {
